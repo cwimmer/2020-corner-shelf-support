@@ -28,7 +28,7 @@ When designing some aluminum extrusion shelves for my 3D printers, I came to the
 
 ## Availability
 
-I'm having a batch of these manufactured.  [Contact me](https://publish.obsidian.md/theplayground/Whoami) if you are interested in some.
+I'm having a batch of these manufactured.  [Contact me](https://the-playground.net/Whoami) if you are interested in some.
 
 ## License
 
