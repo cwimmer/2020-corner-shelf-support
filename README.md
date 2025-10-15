@@ -23,7 +23,7 @@ When designing some aluminum extrusion shelves for my 3D printers, I came to the
 
 - CAD software (e.g., Fusion 360, FreeCAD)
 - 2020 aluminum extrusions
-- M5 x 12 SHCS
+- M5 x 8 SHCS
 - M5 drop nuts or similar
 
 ## Availability
