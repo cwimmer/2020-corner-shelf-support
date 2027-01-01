@@ -1,0 +1,29 @@
+{
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "gruntfuggly.todo-tree",
+        "slevesque.vscode-3dviewer",
+        "davidanson.vscode-markdownlint",
+        "appliedengdesign.vscode-gcode-syntax",
+        "tomoki1207.pdf",
+        "ms-vscode.makefile-tools",
+        "Gruntfuggly.todo-tree",
+        "DavidAnson.vscode-markdownlint",
+        "sst-dev.opencode"
+      ],
+      "settings": {
+        "go.toolsManagement.autoUpdate": true
+      }
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {}
+  },
+  "image": "ghcr.io/cwimmer/devcontainer-opencode2:v1",
+  "name": "2020-corner-shelf-support",
+  "mounts": [
+        "source=2020-corner-shelf-support-opencode2-data,target=/root/.local/share/opencode,type=volume"
+    ]
+}
