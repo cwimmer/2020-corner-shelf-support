@@ -13,9 +13,11 @@ When designing some aluminum extrusion shelves for my 3D printers, I came to the
 ## Getting Started
 
 1. Clone this repository:
+
     ```bash
     git clone https://github.com/cwimmer/2020-corner-shelf-support.git
     ```
+
 2. Review the files files in the `CAD/` directory.
 3. Export or modify the CAD files as needed for your application.
 
